@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 
 // Use local Django backend for contact inquiries
-const CONTACT_API_URL = process.env.NEXT_PUBLIC_API_URL ? `${process.env.NEXT_PUBLIC_API_URL}/inquiries/` : 'https://shreetajrealtor.pythonanywhere.com/api/inquiries/'
+const CONTACT_API_URL = process.env.NEXT_PUBLIC_API_URL ? `${process.env.NEXT_PUBLIC_API_URL}/inquiries/` : 'https://shubhamgharde28.pythonanywhere.com/api/inquiries/'
 
 export async function POST(request: NextRequest) {
   try {

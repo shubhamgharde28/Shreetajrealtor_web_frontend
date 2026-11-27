@@ -309,7 +309,7 @@ export default function TownshipDetailPage() {
         tags: [],
       }
 
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://shreetajrealtor.pythonanywhere.com/api'}/inquiries/`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://shubhamgharde28.pythonanywhere.com/api'}/inquiries/`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

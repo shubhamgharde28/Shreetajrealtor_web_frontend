@@ -1,5 +1,5 @@
 // API service to replace Supabase with Django REST API
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'https://shreetajrealtor.pythonanywhere.com/api'
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'https://shubhamgharde28.pythonanywhere.com/api'
 
 export interface MediaUpload {
   id: number

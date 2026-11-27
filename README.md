@@ -114,7 +114,7 @@ Backend will run on: **http://localhost:8000**
 
 ### Base URL
 ```
-http://localhost:8000/api
+https://shubhamgharde28.pythonanywhere.com/api
 ```
 
 ### Endpoints
@@ -140,8 +140,10 @@ http://localhost:8000/api
 
 ### `.env.local` (Frontend)
 ```
-NEXT_PUBLIC_API_URL=http://localhost:8000/api
+NEXT_PUBLIC_API_URL=https://shubhamgharde28.pythonanywhere.com/api
 ```
+
+Set `NEXT_PUBLIC_API_URL=http://localhost:8000/api` when running against a local backend.
 
 ### Django Settings (Backend)
 Edit `backend/realtor_backend/settings.py` for:
