@@ -125,8 +125,8 @@ export default function ContactPage() {
                 </div>
                 <h3 className="text-xl font-bold text-foreground mb-2">Phone</h3>
                 <p className="text-muted-foreground mb-4">Call us for immediate assistance</p>
-                <a href="tel:+15551234567" className="text-primary font-semibold hover:text-primary/80 text-lg">
-                  +1 (555) 123-4567
+                <a href="tel:+919021057148" className="text-primary font-semibold hover:text-primary/80 text-lg">
+                  090210 57148
                 </a>
               </div>
 
@@ -137,10 +137,10 @@ export default function ContactPage() {
                 <h3 className="text-xl font-bold text-foreground mb-2">Email</h3>
                 <p className="text-muted-foreground mb-4">Send us your inquiry</p>
                 <a
-                  href="mailto:info@shreetajrealtor.com"
+                  href="mailto:info@shreetajgroup.in"
                   className="text-accent font-semibold hover:text-accent/80 text-lg"
                 >
-                  info@shreetajrealtor.com
+                  info@shreetajgroup.in
                 </a>
               </div>
 

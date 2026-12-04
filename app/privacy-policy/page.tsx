@@ -169,11 +169,11 @@ export default function PrivacyPolicy() {
               <div className="grid md:grid-cols-2 gap-4">
                 <div className="flex items-center gap-3">
                   <Mail className="w-5 h-5 text-primary" />
-                  <span className="text-gray-700">privacy@shreetajrealtor.com</span>
+                  <span className="text-gray-700">info@shreetajgroup.in</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Phone className="w-5 h-5 text-primary" />
-                  <span className="text-gray-700">+91 88888 88888</span>
+                  <span className="text-gray-700">090210 57148</span>
                 </div>
               </div>
             </div>

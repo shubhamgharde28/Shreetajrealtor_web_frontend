@@ -218,8 +218,8 @@ export default function TermsOfService() {
                 If you have any questions about these Terms of Service, please contact us at:
               </p>
               <div className="space-y-2 text-sm text-gray-600">
-                <p><strong>Email:</strong> legal@shreetajrealtor.com</p>
-                <p><strong>Phone:</strong> +91 88888 88888</p>
+                <p><strong>Email:</strong> info@shreetajgroup.in</p>
+                <p><strong>Phone:</strong> 090210 57148</p>
                 <p><strong>Address:</strong> 123 Real Estate Ave, Business District, Mumbai</p>
               </div>
             </div>

@@ -42,10 +42,10 @@ export default function ContactCTA() {
             <h3 className="text-xl font-bold text-white mb-2">Call Us</h3>
             <p className="text-gray-400 mb-4">Speak with our experts</p>
             <a 
-              href="tel:+918888888888" 
+              href="tel:+919021057148" 
               className="text-primary hover:text-primary/80 transition-colors font-semibold text-lg"
             >
-              +91 88888 88888
+              090210 57148
             </a>
           </div>
 
@@ -56,10 +56,10 @@ export default function ContactCTA() {
             <h3 className="text-xl font-bold text-white mb-2">Email Us</h3>
             <p className="text-gray-400 mb-4">Get detailed information</p>
             <a 
-              href="mailto:info@shreetajrealtor.com"
+              href="mailto:info@shreetajgroup.in"
               className="text-green-400 hover:text-green-300 transition-colors font-semibold"
             >
-              info@shreetajrealtor.com
+              info@shreetajgroup.in
             </a>
           </div>
 

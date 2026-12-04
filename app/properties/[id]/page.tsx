@@ -348,13 +348,13 @@ export default function PropertyDetailPage() {
                   
                   <div className="space-y-2">
                     <a
-                      href="tel:+919876543210"
+                      href="tel:+919021057148"
                       className="btn-primary block text-center py-2.5 rounded-lg"
                     >
                       Call Agent
                     </a>
                     <a
-                      href="mailto:info@shreetajrealtor.com"
+                      href="mailto:info@shreetajgroup.in"
                       className="btn-secondary block text-center py-2.5 rounded-lg"
                     >
                       Send Email
@@ -364,14 +364,14 @@ export default function PropertyDetailPage() {
                   <div className="p-3 bg-white/50 dark:bg-black/20 rounded-lg space-y-2 text-xs">
                     <p>
                       <span className="font-semibold">Phone:</span><br />
-                      <a href="tel:+919876543210" className="text-primary">
-                        +91 98765 43210
+                      <a href="tel:+919021057148" className="text-primary">
+                        090210 57148
                       </a>
                     </p>
                     <p>
                       <span className="font-semibold">Email:</span><br />
-                      <a href="mailto:info@shreetajrealtor.com" className="text-primary break-all">
-                        info@shreetajrealtor.com
+                      <a href="mailto:info@shreetajgroup.in" className="text-primary break-all">
+                        info@shreetajgroup.in
                       </a>
                     </p>
                   </div>

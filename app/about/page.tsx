@@ -39,18 +39,18 @@ const highlights = [
 ]
 
 const employees = [
-  { id: 1, name: "Rajesh Kumar", role: "Senior Consultant", image: "/professional-headshot-businessman.jpg" },
-  { id: 2, name: "Priya Sharma", role: "Property Manager", image: "/professional-woman-headshot.png" },
-  { id: 3, name: "Amit Patel", role: "Sales Executive", image: "/professional-headshot-businessman.jpg" },
-  { id: 4, name: "Neha Singh", role: "Marketing Lead", image: "/professional-woman-headshot.png" },
-  { id: 5, name: "Vikram Mehta", role: "Legal Advisor", image: "/professional-headshot-businessman.jpg" },
-  { id: 6, name: "Anjali Desai", role: "HR Manager", image: "/professional-woman-headshot.png" },
-  { id: 7, name: "Rohan Gupta", role: "Finance Head", image: "/professional-headshot-businessman.jpg" },
-  { id: 8, name: "Divya Nair", role: "Client Relations", image: "/professional-woman-headshot.png" },
-  { id: 9, name: "Suresh Kumar", role: "Operations", image: "/professional-headshot-businessman.jpg" },
-  { id: 10, name: "Shreya Verma", role: "Design Lead", image: "/professional-woman-headshot.png" },
-  { id: 11, name: "Arjun Singh", role: "Business Dev", image: "/professional-headshot-businessman.jpg" },
-  { id: 12, name: "Sneha Rao", role: "Senior Executive", image: "/professional-woman-headshot.png" },
+  { id: 1, name: "Rajesh Kumar", role: "Senior Consultant" },
+  { id: 2, name: "Priya Sharma", role: "Property Manager" },
+  { id: 3, name: "Amit Patel", role: "Sales Executive" },
+  { id: 4, name: "Neha Singh", role: "Marketing Lead" },
+  { id: 5, name: "Vikram Mehta", role: "Legal Advisor" },
+  { id: 6, name: "Anjali Desai", role: "HR Manager" },
+  { id: 7, name: "Rohan Gupta", role: "Finance Head" },
+  { id: 8, name: "Divya Nair", role: "Client Relations" },
+  { id: 9, name: "Suresh Kumar", role: "Operations" },
+  { id: 10, name: "Shreya Verma", role: "Design Lead" },
+  { id: 11, name: "Arjun Singh", role: "Business Dev" },
+  { id: 12, name: "Sneha Rao", role: "Senior Executive" },
 ]
 
 // Hero images for carousel
@@ -188,17 +188,17 @@ export default function AboutPage() {
                       <div className="absolute -inset-2 bg-gradient-to-br from-primary to-secondary rounded-lg blur-lg opacity-50"></div>
                       <img
                         src="/professional-man-headshot.png"
-                        alt="Rajesh Kumar - Director"
+                        alt="Hasan Sheikh - Director"
                         srcSet="/professional-man-headshot.png 1x"
                         className="w-full h-full object-cover rounded-lg shadow-2xl border-4 border-white relative"
                       />
                     </div>
                   </div>
                   <div className="w-full md:w-1/2 flex flex-col justify-center">
-                    <h3 className="text-3xl md:text-4xl font-black text-foreground mb-2">Rajesh Kumar</h3>
+                    <h3 className="text-3xl md:text-4xl font-black text-foreground mb-2">Hasan Sheikh</h3>
                     <p className="text-xl md:text-2xl text-primary font-bold mb-6">Founder & Director</p>
                     <p className="text-base md:text-lg text-muted-foreground mb-6 leading-relaxed">
-                      With over 25 years of experience in the real estate industry, Rajesh Kumar has built Shreetaj
+                      With over 25 years of experience in the real estate industry, Hasan Sheikh has built Shreetaj
                       Realtor into one of the most trusted names in property solutions. His visionary leadership and
                       unwavering commitment to excellence have transformed the way people buy, sell, and invest in
                       properties.
@@ -222,13 +222,16 @@ export default function AboutPage() {
                     key={employee.id}
                     className="bg-card rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition-all border border-border group"
                   >
-                    <div className="relative h-72 md:h-80 overflow-hidden bg-muted">
-                      <img
-                        src={employee.image || "/placeholder.svg"}
-                        alt={employee.name}
-                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div className="flex h-72 md:h-80 items-center justify-center overflow-hidden bg-gradient-to-br from-primary/15 via-secondary/20 to-primary/30">
+                      <span
+                        aria-label={`${employee.name} initials`}
+                        className="flex h-36 w-36 items-center justify-center rounded-full bg-primary text-4xl font-bold text-white shadow-lg transition-transform duration-500 group-hover:scale-110"
+                      >
+                        {employee.name
+                          .split(" ")
+                          .map((namePart) => namePart[0])
+                          .join("")}
+                      </span>
                     </div>
                     <div className="p-6 bg-white">
                       <h3 className="text-lg font-bold text-foreground group-hover:text-primary transition-colors">

@@ -162,20 +162,20 @@ export default function Footer() {
               <ul className="space-y-4">
                 <li>
                   <a
-                    href="tel:+918888888888"
+                    href="tel:+919021057148"
                     className="flex items-center gap-3 text-white/70 hover:text-white transition-all duration-300 group"
                   >
                     <Phone size={18} className="flex-shrink-0 group-hover:text-muted transition-colors" />
-                    <span className="text-sm font-medium">+91 88888 88888</span>
+                    <span className="text-sm font-medium">090210 57148</span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="mailto:info@shreetajrealtor.com"
+                    href="mailto:info@shreetajgroup.in"
                     className="flex items-center gap-3 text-white/70 hover:text-white transition-all duration-300 group"
                   >
                     <Mail size={18} className="flex-shrink-0 group-hover:text-muted transition-colors" />
-                    <span className="text-sm font-medium">info@shreetajrealtor.com</span>
+                    <span className="text-sm font-medium">info@shreetajgroup.in</span>
                   </a>
                 </li>
                 <li>

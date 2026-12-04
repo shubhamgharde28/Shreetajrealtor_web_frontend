@@ -388,13 +388,13 @@ export default function InquiryForm({
         <div className="mt-6 pt-6 border-t border-gray-200">
           <p className="text-sm text-gray-600 mb-3">Or contact us directly:</p>
           <div className="flex flex-wrap gap-4 text-sm">
-            <a href="tel:+919876543210" className="flex items-center gap-2 text-gray-600 hover:text-primary">
+            <a href="tel:+919021057148" className="flex items-center gap-2 text-gray-600 hover:text-primary">
               <Phone size={16} />
-              +91 98765 43210
+              090210 57148
             </a>
-            <a href="mailto:info@shreetajrealtor.com" className="flex items-center gap-2 text-gray-600 hover:text-primary">
+            <a href="mailto:info@shreetajgroup.in" className="flex items-center gap-2 text-gray-600 hover:text-primary">
               <Mail size={16} />
-              info@shreetajrealtor.com
+              info@shreetajgroup.in
             </a>
           </div>
         </div>
